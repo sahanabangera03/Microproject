@@ -1,0 +1,126 @@
+<head>
+    <title>EduSmart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #7054a5;
+    color: white;
+    padding: 15px 30px;
+}
+
+header h1 {
+    display: inline-block;
+    margin: 5px 20px;
+}
+
+nav {
+    float: right;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffe08a;
+}
+
+/* Home Section */
+.home {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #e9e1fa;
+}
+
+.home h2 {
+    font-size: 32px;
+    color: #543b82;
+}
+
+.home p {
+    font-size: 18px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #7054a5;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #543b82;
+}
+
+/* About and Contact */
+#about, #contact {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+#about p, #contact p {
+    line-height: 1.7;
+}
+
+/* Footer */
+footer {
+    background-color: #7054a5;
+    color: white;
+    text-align: center;
+    padding: 12px;
+
+}
+
+/* Extra Home Page Design */
+
+.features {
+    background-color: #f5f3ff;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.feature-box {
+    display: inline-block;
+    background-color: white;
+    width: 230px;
+    padding: 20px;
+    margin: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+#about {
+    background-color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+#contact {
+    background-color: #e9e1fa;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#about h2, #contact h2 {
+    color: #543b82;
+}

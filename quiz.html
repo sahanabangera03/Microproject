@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz - EduSmart</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>EduSmart</h1>
+
+        <nav>
+            <a href="index.html.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="notes.html">Study Notes</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <section class="quiz">
+        <h2>Online Quiz</h2>
+        <p>Test your basic HTML knowledge.</p>
+
+       
+<div class="quiz-box">
+
+    <div class="quiz-top">
+        <h3 id="question-number">Question 1 of 5</h3>
+        <p id="timer">Time Left: 60s</p>
+    </div>
+
+    <p id="question">Loading question...</p>
+
+    <div id="options">
+    </div>
+
+    <button id="next-btn" onclick="nextQuestion()">
+        Next Question
+    </button>
+
+    <p id="result"></p>
+
+</div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 EduSmart</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+    <script src="quiz.js"></script>
+
+
+</body>
+</html>

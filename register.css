@@ -1,0 +1,70 @@
+
+.registration {
+    width: 420px;
+    max-width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.registration h2 {
+    text-align: center;
+    color: #543b82;
+    margin-bottom: 10px;
+}
+
+.registration p {
+    text-align: center;
+    color: #666;
+}
+
+#registrationForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#registrationForm label {
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #543b82;
+    font-weight: bold;
+}
+
+#registrationForm input,
+#registrationForm select {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#registrationForm button {
+    margin-top: 22px;
+    padding: 12px;
+    background-color: #7054a5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#registrationForm button:hover {
+    background-color: #543b82;
+}
+
+#message {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 500px) {
+    .registration {
+        width: auto;
+        margin: 25px 15px;
+    }
+}
